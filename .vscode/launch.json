@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "shapes",
+            "request": "launch",
+            "mainClass": "java_code.experiment3.shapes",
+            "projectName": "Algorithm-Training_5bbee6bb"
+        },
+        {
+            "type": "java",
             "name": "CarTest",
             "request": "launch",
             "mainClass": "java_code.CarTest",
