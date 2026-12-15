@@ -32,7 +32,6 @@ class linkedList{
             } 
             head->next=nullptr;
             tail=head;
-            size++;
         }
 
         void display()const{

@@ -53,7 +53,7 @@ class binaryTree{
                     st.emplace(cur);
                     cur=cur->left;
                 }else{
-                    node*top=st.top();
+                    const node*top=st.top();
                     if(top->right&&top->right!=lastVisited){
                         cur=top->right;
                     }else{
